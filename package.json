@@ -1,6 +1,6 @@
 {
   "name": "portfolio-savio",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -23,5 +23,15 @@
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
+  },
+  "description": "Portfólio de Sávio Gabriel, desenvolvedor full stack. Next.js 16, React 19, TypeScript, Tailwind 4 e Motion.",
+  "author": "Sávio Gabriel",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaviogDev/portfolio.git"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }
